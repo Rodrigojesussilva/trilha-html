@@ -20,7 +20,7 @@ Para praticar, abra `exercicio.html` com um editor de texto (por exemplo, Bloco 
 4. Clique com o botão direito no editor e escolha **Open with Live Server**.
 5. Edite o conteúdo do projeto nessa página, salve e acompanhe a atualização no navegador.
 
-Cada aula tem um desafio próprio. As práticas usam o CSS do curso e recursos locais.
+As páginas das aulas usam o estilo visual do curso. O site final da aula 11 é um projeto separado, feito somente com HTML.
 
 ## Conteúdo
 
@@ -33,6 +33,7 @@ Cada aula tem um desafio próprio. As práticas usam o CSS do curso e recursos l
 7. HTML semântico
 8. Formulários
 9. Acessibilidade e boas práticas
-10. Projeto final: página de perfil
+10. Página de perfil
+11. Seu primeiro site com HTML puro
 
 O curso cobre os fundamentos para começar a criar páginas. HTML é uma especificação ampla; depois desta trilha, consulte a documentação de referência do MDN ou do WHATWG para aprofundar elementos e atributos específicos.
