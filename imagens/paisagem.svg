@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="title desc">
+  <title id="title">Paisagem com montanhas e lago</title>
+  <desc id="desc">Sol amarelo sobre montanhas verdes, com um lago azul na parte inferior.</desc>
+  <rect width="720" height="400" rx="22" fill="#dff1f3"/>
+  <circle cx="550" cy="92" r="42" fill="#f5c95c"/>
+  <path d="M0 268 145 110l123 145L395 92l185 205 140-105v208H0z" fill="#9bbd79"/>
+  <path d="m265 255 130-163 92 102-39-13-25 20-26-11-27 25-25-9-31 27z" fill="#668b57"/>
+  <path d="M0 280q125-34 244 0t239 0 237 0v120H0z" fill="#79b8c2"/>
+  <path d="M0 316q142-23 274 0t239 0 207 2" fill="none" stroke="#d9f2ed" stroke-width="8" stroke-linecap="round"/>
+  <path d="m144 110 37 45-34-7-24 14zM395 92l34 51-31-13-22 20z" fill="#f5f4e8"/>
+  <path d="M0 276q99-52 188-6t160-1 180 7 192-4v38q-129-14-218 6t-190-4-151-4T0 330z" fill="#789260" opacity=".85"/>
+</svg>
